@@ -1,0 +1,389 @@
+.search{
+    display: flex;
+    gap: 20px;
+    font-size: 30px;
+   margin-right: 120px;
+}
+
+
+.signbutton{
+    margin-top: 10px;
+    border: none;
+    border-radius: 18px;
+    height: 35px;
+   display: flex;
+   width: 200px;
+    justify-content: space-between;
+    padding: 8px;
+    background-color: rgb(219, 128, 49);
+}
+.banner{
+    text-decoration: none;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+@media(max-width:600px){
+    .banner{
+        flex-direction: column;
+        align-items: center;
+        height: 700px;
+    }
+    
+}
+.signbutton a{
+    color: #B88E2F;
+    text-decoration: none;
+}
+#navMenu{
+    margin-right: 200px;
+
+}
+.banner button{
+    background-color: yellow;
+}
+.bannerinside1{
+    padding-top: 450px;
+    margin-left: 50px;
+}
+.bannerinside2{
+    padding-top: 450px;
+    margin-right: 50px;
+}
+@media(max-width:600px){
+    .bannerinside2{
+        padding: 10px;
+        font-size: 10px;
+    }
+    
+}
+@media(max-width:600px){
+    .bannerinside1{
+       margin: 1px;
+    }
+    
+}
+.navbutton{
+    display: flex;
+    flex-direction: column;
+}
+.head{
+    text-align: center;
+    margin-top: 50px;
+}
+.button{
+    display: flex;
+    flex-direction: column;
+}
+#add{
+    width: 130px;
+    border-radius: 5px;
+    margin-left: 60px;
+    border: none;
+    margin-bottom: 20px;
+}
+.box{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    margin: 50px;
+}
+@media(max-width:600px){
+    .box{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
+.more{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 230px;
+}
+.box1{
+    background-color: #B88E2F;
+    border-radius: 8px;
+}
+.boxes{
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+}
+.boxone img{
+    border-radius: 6px;
+}
+@media(max-width:600px){
+    .boxes{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
+.head h5{
+    border: 2px solid #B88E2F;
+    width: 300px;
+    text-align: center;
+    background-color: #B88E2F;
+    margin: auto;
+}
+.section1{
+    display: flex;
+    justify-content: space-between;
+    margin: 60px;
+}
+@media(max-width:600px){
+    .section1{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .section1img img{
+        width: 100%;
+    }
+}
+.head h3{
+    margin-top: 50px;
+}
+.team{
+    display: flex;
+    justify-content: space-evenly;
+}
+@media(max-width:600px){
+    .team{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
+.head img{
+    margin-top: 20px;
+}
+.edge{
+    display: flex;
+    margin-left: 50px;
+}
+.edgepara{
+    margin-top: 20px;
+}
+@media(max-width:600px){
+    .footer{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        text-align: center;
+    }
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer1 ul li{
+    list-style-type: none;
+    margin-top: 9px;
+}
+.footer1 i{
+    font-size: 30px;
+    
+}
+.footericon{
+    margin-left: 30px;
+}
+.footer2{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+.footer2 h5{
+    margin-top: 80px;
+}
+@media(max-width:600px){
+    .footer2{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
+.head h5 a{
+  text-decoration: none;
+  color: black;
+}
+.details{
+    text-align: center;
+    border: 2px solid;
+    margin: 60px;
+    height: 250px;
+    border-radius: 9px;
+}
+.detailbox{
+    display: flex;
+    justify-content: space-evenly;
+}
+.detailbox1 i{
+    font-size: 30px;
+    margin-top: 10px;
+}
+.details h4{
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.detailbox1{
+    border: 2px solid;
+    width: 200px;
+    height: 150px;
+    border-radius: 9px;
+    background-color: #b3651c;
+}
+@media(max-width:600px){
+    .detailbox{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        
+    }
+}
+@media(max-width:600px){
+    .details{
+        height: 550px;
+    }
+}
+.map img{
+    width: 100%;
+}
+.section2{
+    text-align: center;
+    border: 2px solid;
+    width: 800px;
+    margin: auto;
+    height: 400px;
+    margin-top: 50px;
+}
+.form{
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+}
+.email{
+    display: flex;
+    flex-direction: column;
+    
+}
+.name label{
+    margin-right: 140px;
+}
+.email label{
+    margin-right: 140px;
+}
+.name input{
+    background-color: black;
+    color: white;
+    height: 40px;
+    border-radius: 10px;
+    width: 200px;
+}
+.email input{
+    background-color: black;
+    color: white;
+    height: 40px;
+    border-radius: 10px;
+    width: 200px;
+}
+.number{
+    display: flex;
+    flex-direction: column;
+}
+.message{
+     display: flex;
+    flex-direction: column;
+}
+.number label{
+    margin-right: 80px;
+}
+.message label{
+    margin-right: 120px;
+}
+.number input{
+    background-color: black;
+    color: white;
+    height: 40px;
+    border-radius: 10px;
+    width: 200px;
+}
+.message input{
+    background-color: black;
+    color: white;
+    height: 40px;
+    border-radius: 10px;
+    width: 200px;
+}
+.cat1 ul li{
+    list-style-type: none;
+    margin-top: 10px;
+}
+.cat1 ul li a{
+    text-decoration: none;
+    
+}
+.cat1{
+border: 2px solid;
+width: 200px;
+margin: 30px;
+background-color: #B88E2F;
+border-radius: 10px;
+}
+.cat1 h4{
+    margin-top: 20px;
+}
+.filter{
+    border: 2px solid;
+width: 200px;
+margin: 30px;
+background-color: #B88E2F;
+border-radius: 10px;
+height: 160px;
+}
+.filter input{
+    margin-left: 20px;
+    
+}
+.filter h6{
+    margin-left: 20px;
+}
+.section3{
+    display: flex;
+    gap: 100px;
+}
+.color a{
+    color: white;
+}
+.black a{
+    color: black;
+}
+.kitchenbox{
+    display: flex;
+    gap: 300px;
+    text-align: center;
+    margin-top:20px;
+}
+@media(max-width:600px){
+    .section3{
+        flex-direction: column;
+        align-items: center;
+    
+    }
+}
+@media(max-width:600px){
+    .kitchenbox{
+       flex-direction: column;
+        align-items: center;
+    }
+}
+.box1 a{
+    text-decoration: none;
+    color: black;
+}
